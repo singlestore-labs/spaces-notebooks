@@ -6,7 +6,7 @@ We demonstrate how to build and host a real-time recommendation engine for free 
     """
 icon="crystal-ball"
 difficulty="intermediate"
-duration="TBD"
+duration="30_min"
 tags=["starter"]
 lesson_areas=["AI", "Real-time"]
 topics=["AI & Search"]

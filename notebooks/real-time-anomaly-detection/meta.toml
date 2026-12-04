@@ -6,7 +6,7 @@ description="""\
     """
 icon="chart-scatter"
 difficulty="intermediate"
-duration="TBD"
+duration="30_min"
 tags=["starter"]
 lesson_areas=["AI", "Real-time"]
 topics=["AI & Search"]

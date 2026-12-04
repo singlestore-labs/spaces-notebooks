@@ -7,7 +7,7 @@ description="""\
     """
 icon="browser"
 difficulty="beginner"
-duration="TBD"
+duration="10_min"
 tags=["starter", "notebooks", "python"]
 lesson_areas=[]
 topics=[]

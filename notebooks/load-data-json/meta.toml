@@ -5,7 +5,7 @@ description="""\
     Employee Data Analysis use case illustrates how to leverage SingleStore's capabilities to process and analyze JSON data from a Amazon S3 data source.
     """
 difficulty="beginner"
-duration="TBD"
+duration="10_min"
 tags=["starter"]
 lesson_areas=["Ingest"]
 topics=["App Dev"]

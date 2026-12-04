@@ -6,7 +6,7 @@ description="""\
     """
 icon="chart-network"
 difficulty="beginner"
-duration="TBD"
+duration="10_min"
 tags=["starter", "vectordb", "genai", "huggingface", "semanticsearch"]
 lesson_areas=["AI", "Python SDK"]
 topics=["AI & Search", "App Dev"]

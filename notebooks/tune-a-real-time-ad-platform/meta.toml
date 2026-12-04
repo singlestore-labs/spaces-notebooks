@@ -8,7 +8,7 @@ description="""\
     """
 icon="bolt"
 difficulty="intermediate"
-duration="TBD"
+duration="30_min"
 tags=["starter"]
 lesson_areas=["Query Performance", "Real-time"]
 topics=["App Dev"]

@@ -6,7 +6,7 @@ description="""\
     improved full-text index manageability.
     """
 difficulty="intermediate"
-duration="TBD"
+duration="20_min"
 tags=[]
 lesson_areas=["AI"]
 topics=["AI & Search"]

@@ -6,7 +6,7 @@ description="""\
     """
 icon="camera-movie"
 difficulty="intermediate"
-duration="TBD"
+duration="20_min"
 tags=["advanced"]
 lesson_areas=["AI"]
 topics=["AI & Search"]

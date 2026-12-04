@@ -6,7 +6,7 @@ description="""\
     """
 icon="pipeline"
 difficulty="beginner"
-duration="TBD"
+duration="10_min"
 tags=["cdc", "mongo", "kai"]
 lesson_areas=["Data Management"]
 topics=["App Dev"]

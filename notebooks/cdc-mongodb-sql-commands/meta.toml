@@ -5,7 +5,7 @@ description = """
     Setup CDC Replication from MongoDB® to SingleStore using SQL commands. """
 icon = "database"
 difficulty="intermediate"
-duration="TBD"
+duration="10_min"
 tags =  ["mongo", "pipeline", "cdc", "ingest", "kai"]
 lesson_areas=["Data Management"]
 topics=["App Dev"]

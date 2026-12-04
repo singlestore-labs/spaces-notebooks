@@ -6,7 +6,7 @@ description="""\
     additional streaming sources without intermediate infrastructure.
     """
 difficulty="intermediate"
-duration="TBD"
+duration="20_min"
 tags=[]
 lesson_areas=["Ingest"]
 topics=["Integration"]

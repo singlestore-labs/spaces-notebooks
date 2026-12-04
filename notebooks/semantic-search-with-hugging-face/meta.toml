@@ -7,7 +7,7 @@ description="""\
     """
 icon="chart-network"
 difficulty="beginner"
-duration="TBD"
+duration="20_min"
 tags=["starter"]
 lesson_areas=["AI"]
 topics=["AI & Search"]
