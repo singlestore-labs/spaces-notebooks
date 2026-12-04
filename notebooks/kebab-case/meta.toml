@@ -6,7 +6,7 @@ description="""\
     """
 icon="database"
 difficulty="advanced"
-duration="TBD"
+duration="10_min"
 tags=["advanced", "automation", "tuning"]
 lesson_areas=[]
 topics=[]

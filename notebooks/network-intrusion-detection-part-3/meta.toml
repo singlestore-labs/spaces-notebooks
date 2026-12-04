@@ -7,7 +7,7 @@ description="""
     This notebook requires adjustments to work out of the box."""
 icon="browser"
 difficulty="advanced"
-duration="TBD"
+duration="10_min"
 tags=["advanced"]
 lesson_areas=["AI", "Real-time"]
 topics=["AI & Search"]

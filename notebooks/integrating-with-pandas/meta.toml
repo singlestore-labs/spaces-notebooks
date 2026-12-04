@@ -7,7 +7,7 @@ description="""\
     """
 icon="database"
 difficulty="beginner"
-duration="TBD"
+duration="20_min"
 tags=["starter", "dataframe", "python"]
 lesson_areas=["Python SDK"]
 topics=["App Dev"]

@@ -9,7 +9,7 @@ description="""\
     and grade it honestly at the real attack rate."""
 icon="radar"
 difficulty="intermediate"
-duration="TBD"
+duration="30_min"
 tags=["starter"]
 lesson_areas=["AI", "Real-time", "Ingest"]
 topics=["AI & Search"]

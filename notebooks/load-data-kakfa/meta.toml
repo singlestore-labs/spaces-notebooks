@@ -5,7 +5,7 @@ description="""\
     The Real-Time Event Monitoring use case illustrates how to leverage SingleStore's capabilities to process and analyze streaming data from a Kafka data source.
     """
 difficulty="beginner"
-duration="TBD"
+duration="10_min"
 tags=["starter"]
 lesson_areas=["Ingest"]
 topics=["Integration"]

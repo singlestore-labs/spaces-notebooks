@@ -4,7 +4,7 @@ title="Importing Data from Kafka into SingleStore using Pipelines"
 description="""\
     This notebook demonstrates how to create a sample table in SingleStore, set up a pipeline to import data from Kafka topic."""
 difficulty="beginner"
-duration="TBD"
+duration="10_min"
 tags=["loaddata", "kafka"]
 lesson_areas=["Ingest"]
 topics=["Integration"]

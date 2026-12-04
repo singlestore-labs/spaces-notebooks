@@ -5,7 +5,7 @@ description="""\
     SingleStore Helios SmartDR, continuous backups, and self-service point-in-time recovery.
     """
 difficulty="beginner"
-duration="TBD"
+duration="10_min"
 tags=[]
 lesson_areas=["Data Management"]
 topics=["App Dev"]

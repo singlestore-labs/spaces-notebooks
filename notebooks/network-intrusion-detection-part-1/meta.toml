@@ -8,7 +8,7 @@ description="""
     and fraud detection where only a small percentage of events are potentially malicious."""
 icon="browser"
 difficulty="advanced"
-duration="TBD"
+duration="10_min"
 tags=["advanced"]
 lesson_areas=["AI", "Real-time"]
 topics=["AI & Search"]

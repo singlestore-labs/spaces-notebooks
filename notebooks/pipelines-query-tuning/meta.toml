@@ -5,7 +5,7 @@ description="""\
     Create a SingleStore pipeline to track the International Space Station and adjust queries & schema to optimize performance.
     """
 difficulty="advanced"
-duration="TBD"
+duration="10_min"
 tags=["beginner", "kafka", "pipeline", "querytuning"]
 lesson_areas=["Query Performance", "Ingest"]
 topics=["App Dev", "Integration"]

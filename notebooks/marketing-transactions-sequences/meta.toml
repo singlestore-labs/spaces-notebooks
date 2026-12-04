@@ -9,7 +9,7 @@ description="""\
     """
 icon="database"
 difficulty="intermediate"
-duration="TBD"
+duration="30_min"
 tags=[]
 lesson_areas=["Data Management"]
 topics=["App Dev"]

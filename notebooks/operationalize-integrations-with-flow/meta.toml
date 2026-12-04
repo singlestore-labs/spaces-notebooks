@@ -5,7 +5,7 @@ description="""\
     Demonstrate console setup, Flow APIs, automation, CDC, \
     and commonly used source connectors."""
 difficulty="intermediate"
-duration="TBD"
+duration="30_min"
 tags=["advanced"]
 lesson_areas=["Integrations"]
 topics=["Integration"]

@@ -6,7 +6,7 @@ description="""\
     """
 icon="notes"
 difficulty="beginner"
-duration="TBD"
+duration="10_min"
 tags=["starter", "sql"]
 lesson_areas=["Query Performance"]
 topics=["App Dev"]

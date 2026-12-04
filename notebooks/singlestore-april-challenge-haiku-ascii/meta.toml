@@ -6,7 +6,7 @@ description="""\
     """
 icon="chart-network"
 difficulty="intermediate"
-duration="TBD"
+duration="10_min"
 tags=["challenge", "haiku", "ascii"]
 lesson_areas=[]
 topics=[]

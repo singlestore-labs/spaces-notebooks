@@ -6,7 +6,7 @@ description = """\
     """
 icon = "book-open-cover"
 difficulty="intermediate"
-duration="TBD"
+duration="20_min"
 tags=["advanced"]
 lesson_areas=["AI"]
 topics=["AI & Search"]
