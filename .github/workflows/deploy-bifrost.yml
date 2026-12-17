@@ -1,15 +1,31 @@
 name: Trigger bifrost deployment
 
+# Manual only. Run with: gh workflow run deploy-bifrost.yml --ref master
 on:
-  push:
-    branches:
-      - master
+  workflow_dispatch:
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Verify actor is listed in CODEOWNERS
+        env:
+          ACTOR: ${{ github.triggering_actor }}
+          REF: ${{ github.ref }}
+        run: |
+          if [ "$REF" != "refs/heads/master" ]; then
+            echo "::error::This workflow can only be run against master (got $REF)"
+            exit 1
+          fi
+          if ! grep -v '^\s*#' CODEOWNERS | grep -oE '@[A-Za-z0-9_./-]+' | tr -d '@' | grep -qixF "$ACTOR"; then
+            echo "::error::$ACTOR is not listed in CODEOWNERS and cannot run this workflow"
+            exit 1
+          fi
+
       - name: Trigger gitlab pipeline
         env:
           GITLAB_API_TOKEN: ${{ secrets.GITLAB_API_TOKEN }}

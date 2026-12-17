@@ -85,3 +85,39 @@ The checks run automatically when you attempt to commit, but you can run them ma
 ```bash
 pre-commit run --all-files
 ```
+
+
+## Releasing and deploying (maintainers)
+
+Merging to `master` does **not** publish anything automatically. Spaces only picks up new notebooks when a maintainer runs the workflows below, so merged changes stay out of Spaces until you choose to release them.
+
+| Workflow | What it does |
+| --- | --- |
+| [`release-samples.yml`](.github/workflows/release-samples.yml) | Creates a `v<timestamp>` tag and GitHub release for the current `master` commit, with the stripped and full notebook zips attached. |
+| [`deploy-bifrost.yml`](.github/workflows/deploy-bifrost.yml) | Triggers the production bifrost deployment pipeline on GitLab. |
+
+Both are `workflow_dispatch` only and are independent of each other. Run the release first, wait for it to succeed (`gh run list`), then run the deploy:
+
+```bash
+gh workflow run release-samples.yml --ref master
+gh workflow run deploy-bifrost.yml --ref master
+```
+
+(or use the **Run workflow** button in the **Actions** tab.) Each workflow checks whoever started or re-ran it against the [CODEOWNERS](CODEOWNERS) file and fails for anyone not listed, or for any ref other than `master`. To change who can release, update CODEOWNERS.
+
+### Pinned releases
+
+Some internal consumers pin to a specific release tag and the SHA-256 of that release's `notebooks-stripped.zip`. A new release is not picked up by them until the owning team updates that pin, so after releasing, hand the tag and hash to them through the internal process.
+
+1. Run the release and deploy as described above, and wait for both to succeed.
+2. Find the new tag (for example `gh release list --limit 1`) and confirm it points at the `master` commit you intended to release:
+   ```bash
+   git fetch --tags && git rev-list -n 1 <tag>
+   git branch -r --contains <tag>   # should include origin/master
+   ```
+3. Compute the SHA-256 yourself from the release asset. Do not copy a hash from the release notes, since those can be edited after the fact:
+   ```bash
+   gh release download <tag> -p notebooks-stripped.zip -O - | shasum -a 256
+   ```
+   Only `notebooks-stripped.zip` is used; `notebooks-full.zip` is not.
+4. Share the tag and hash with the owning team via the internal process.
