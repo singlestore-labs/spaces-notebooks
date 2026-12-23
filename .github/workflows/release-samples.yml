@@ -1,9 +1,10 @@
 name: Upload Release Assets
 
+# Manual only: releases (and the tags Spaces picks up) are no longer created on
+# every push to master. Run with:
+#   gh workflow run release-samples.yml --ref master
 on:
-  push:
-    branches:
-      - master
+  workflow_dispatch:
 
 jobs:
   build:
@@ -16,6 +17,20 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v3
+
+      - name: Verify actor is listed in CODEOWNERS
+        env:
+          ACTOR: ${{ github.triggering_actor }}
+          REF: ${{ github.ref }}
+        run: |
+          if [ "$REF" != "refs/heads/master" ]; then
+            echo "::error::This workflow can only be run against master (got $REF)"
+            exit 1
+          fi
+          if ! grep -v '^\s*#' CODEOWNERS | grep -oE '@[A-Za-z0-9_./-]+' | tr -d '@' | grep -qixF "$ACTOR"; then
+            echo "::error::$ACTOR is not listed in CODEOWNERS and cannot run this workflow"
+            exit 1
+          fi
 
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
